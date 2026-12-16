@@ -1,6 +1,6 @@
 name: Exercice 4 (workflow fourni)
 on:
-  pull-request:
+  pull_request:
     branches: [ main ]
   push:
     branches: [ main ]
@@ -14,6 +14,7 @@ jobs:
       - run: npm run lint
   test:
     needs: lints
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
