@@ -1,4 +1,4 @@
-name: Exercice 4 (workflow fourni)
+name: Exercice 4 (workflow corrigé)
 on:
   pull_request:
     branches: [ main ]
@@ -18,5 +18,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-      - run: npm test
       - run: npm ci
+      - run: npm test
